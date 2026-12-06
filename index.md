@@ -34,4 +34,3 @@ the goats of dirt bikes are are `(My top 4)`
   ```
   ---
   image of Jett Lawrence:
-  ![Image](http://www.supercrosslive.com/photos/jett-lawrence/a.png)
