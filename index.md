@@ -1,6 +1,6 @@
-#big dirt bike
+# big dirt bike
 
-##small dirtbike
+## small dirtbike
 
 *I like dirt bikes.*
 
@@ -14,8 +14,8 @@ Although all dirt bikes are beautiful in their own ways.
 
 you can find info about supercross races at: [Link](https://www.supercrosslive.com)
 
-Dirt Bikes should be treated with respect
----
+> Dirt Bikes should be treated with respect
+
  some dirt bike brands are
  1. yamaha
  2. suzuki
@@ -25,13 +25,13 @@ Dirt Bikes should be treated with respect
  6. huskavarna
  7. ktm
  8. gasgas
----
+
 the goats of dirt bikes are are `(My top 4)`
 * ricky carmichael
 * James stewart
 * Eli tomac
 * Jett Lawrence
-  ---
+  
   ```
   this is a code block
   and it is so cool because dirt bikes are cool
