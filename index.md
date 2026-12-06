@@ -4,6 +4,10 @@
 
 *I like dirt bikes.*
 
+*italized*
+**BOLD**
+<u>underlined</u> 
+
 my favorite brand is **YAMAHA** because I own one ;)
 Although all dirt bikes are beautiful in their own ways.
 
