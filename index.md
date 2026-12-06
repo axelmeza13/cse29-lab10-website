@@ -14,7 +14,7 @@ Although all dirt bikes are beautiful in their own ways.
 
 you can find info about supercross races at: [Link](https://www.supercrosslive.com)
 
-> Dirt Bikes should be treated with respect
+Dirt Bikes should be treated with respect
 ---
  some dirt bike brands are
  1. yamaha
@@ -30,7 +30,7 @@ the goats of dirt bikes are are `(My top 4)`
 * ricky carmichael
 * James stewart
 * Eli tomac
-* jett lawrence
+* Jett Lawrence
   ---
   ```
   this is a code block
