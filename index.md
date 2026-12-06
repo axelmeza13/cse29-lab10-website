@@ -4,8 +4,10 @@
 
 *I like dirt bikes.*
 
-*italized*
+*italicized*
+
 **BOLD**
+
 <u>underlined</u> 
 
 my favorite brand is **YAMAHA** because I own one ;)
