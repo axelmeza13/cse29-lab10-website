@@ -12,7 +12,7 @@ my favorite brand is **YAMAHA** because I own one ;)
 Although all dirt bikes are beautiful in their own ways.
 
 
-you can find info about supercross races at: [Link](https://www.supercrosslive.com)
+you can find info about dirtbike/supercross races at: [Link](https://www.supercrosslive.com)
 
 > Dirt Bikes should be treated with respect
 
