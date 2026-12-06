@@ -34,3 +34,4 @@ the goats of dirt bikes are are `(My top 4)`
   ```
   ---
   image of Jett Lawrence:
+![JETT LAWRENCE](./jett_lawrence.png)
