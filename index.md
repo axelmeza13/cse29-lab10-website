@@ -33,4 +33,5 @@ the goats of dirt bikes are are `(My top 4)`
   and it is so cool because dirt bikes are cool
   ```
   ---
-  
+  image of Jett Lawrence:
+  ![Image](http://www.supercrosslive.com/photos/jett-lawrence/a.png)
