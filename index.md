@@ -1,6 +1,4 @@
-# big dirt bike
-
-## small dirtbike
+# dirt bike
 
 *I like dirt bikes.*
 
